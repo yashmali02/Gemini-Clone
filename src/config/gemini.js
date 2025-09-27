@@ -4,7 +4,7 @@ import {
   HarmBlockThreshold,
 } from "@google/generative-ai";
 
-const API_KEY = "AIzaSyBaQV6vEXPtYUlz8atwSF2ZbqKEfJYwKmw";
+const API_KEY = "AIzaSyAky3fh_1HDnmF_3wQdNKofy_-BDUZRJwI";
 
 //   const apiKey = process.env.API_KEY;
 const genAI = new GoogleGenerativeAI(API_KEY);
